@@ -1,0 +1,24 @@
+{
+  "name": "calculator",
+  "$schema": "../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "calculator/src",
+  "projectType": "application",
+  "tags": [],
+  "targets": {
+    "serve": {
+      "options": {
+        "port": 4201
+      },
+      "dependsOn": [
+        "typecheck",
+        "host:serve"
+      ]
+    },
+    "build": {
+      "dependsOn": [
+        "^build",
+        "typecheck"
+      ]
+    }
+  }
+}
